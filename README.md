@@ -1,18 +1,37 @@
-# 🧠 60 Days of Machine Learning
+<h1 align="center">60 Days of Machine Learning</h1>
 
-One focused machine-learning mini-project every day for 60 days. The plan starts with NumPy and pandas and works up through classic ML, evaluation, unsupervised learning, neural networks built from scratch, PyTorch, and small applied projects.
+<p align="center">
+  <b>One focused machine-learning project a day for 60 days, from NumPy to PyTorch, built and written up in public.</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=FFD43B" alt="Python 3" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow" />
+  <img src="https://img.shields.io/github/last-commit/Rugved3012/60-days-of-ml?style=flat-square&label=last%20update" alt="Last update" />
+</p>
+
+The plan starts with NumPy and pandas, then works up through statistics, classic ML, model evaluation, unsupervised learning, neural networks built from scratch, PyTorch and small applied projects.
 
 Each day lives in its own folder under [`days/`](days) and contains:
-- the task,
-- my solution (`solution.py`),
-- a short write-up: approach, results, and what I learned.
+- **the task:** what the day's challenge asks for,
+- **the solution:** working code in `solution.py`,
+- **the write-up:** approach, results and what I learned.
 
-## 📈 Progress
+## Progress
 
 <!-- PROGRESS:START -->
 **0 / 60 days complete** (0%)
 
 `░░░░░░░░░░░░░░░░░░░░`
+
+**Up next:** Day 01: Vectorized math (Python & NumPy foundations)
+
+<details>
+<summary><b>All 60 challenges</b></summary>
 
 | Day | Challenge | Topic | Status |
 |---|---|---|---|
@@ -76,9 +95,11 @@ Each day lives in its own folder under [`days/`](days) and contains:
 | 58 | House price model | Applied projects | ⬜ |
 | 59 | Experiment tracking | Applied projects | ⬜ |
 | 60 | Model as an API | Applied projects | ⬜ |
+
+</details>
 <!-- PROGRESS:END -->
 
-## 🗺️ Roadmap
+## Roadmap
 
 | Week | Focus |
 |---|---|
@@ -92,7 +113,7 @@ Each day lives in its own folder under [`days/`](days) and contains:
 | 8 | Deep learning with PyTorch |
 | 9 | Applied projects (spam filter, price model, MLflow, model API) |
 
-## ⚙️ How this repo works
+## How this repo works
 
 ```bash
 pip install -r requirements.txt   # once
@@ -105,6 +126,6 @@ node day.mjs status   # shows progress and what's next
 
 `done` only records a day once `solution.py` contains real code, so every entry here reflects actual work.
 
-## 🛠️ Stack
+## Stack
 
 Python · NumPy · pandas · Matplotlib · seaborn · SciPy · scikit-learn · PyTorch · MLflow · FastAPI
