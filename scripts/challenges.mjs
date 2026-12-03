@@ -14,8 +14,10 @@ export const WEEKS = [
 ];
 
 export const CHALLENGES = [
+  // Kick-off project
+  { title: 'Fake news detection', week: 8, task: 'Train a classifier that labels news articles as real or fake. Use TF-IDF features with logistic regression on ~44k labelled articles, report accuracy, precision, recall and F1 on a held-out test set, and check whether the model is learning the content or just a shortcut in the data.' },
+
   // Week 1 — Python & NumPy foundations
-  { title: 'Vectorized math', week: 0, task: 'Compute mean, variance and standard deviation of a 1,000-element random array three ways: pure Python loops, Python built-ins, and NumPy. Time each with timeit and record the speedup.' },
   { title: 'Array reshaping drills', week: 0, task: 'Create a 4x6 matrix with np.arange; practise reshape, transpose, flatten, stacking (vstack/hstack) and slicing rows/columns. Write 5 assertions that check shapes.' },
   { title: 'Broadcasting', week: 0, task: 'Normalize each column of a 100x5 random matrix to zero mean and unit variance using broadcasting only (no loops). Verify with np.allclose.' },
   { title: 'Matrix multiplication by hand', week: 0, task: 'Implement matmul with triple loops, compare its result and speed against A @ B for 50x50 matrices.' },

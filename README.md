@@ -24,18 +24,18 @@ Each day lives in its own folder under [`days/`](days) and contains:
 ## Progress
 
 <!-- PROGRESS:START -->
-**0 / 60 days complete** (0%)
+**1 / 60 days complete** (2%)
 
 `░░░░░░░░░░░░░░░░░░░░`
 
-**Up next:** Day 01: Vectorized math (Python & NumPy foundations)
+**Up next:** Day 02: Array reshaping drills (Python & NumPy foundations)
 
 <details>
 <summary><b>All 60 challenges</b></summary>
 
 | Day | Challenge | Topic | Status |
 |---|---|---|---|
-| 01 | Vectorized math | Python & NumPy foundations | ⬜ |
+| 01 | [Fake news detection](days/day-01-fake-news-detection) | Applied projects | ✅ 2026-12-03 |
 | 02 | Array reshaping drills | Python & NumPy foundations | ⬜ |
 | 03 | Broadcasting | Python & NumPy foundations | ⬜ |
 | 04 | Matrix multiplication by hand | Python & NumPy foundations | ⬜ |

@@ -1,0 +1,47 @@
+Run on 2026-12-03 · Python 3.14 · scikit-learn, pandas · 4 vCPU Linux sandbox · 3 min 31 s
+
+Articles: train 30,000 · validation 6,000 · test 8,267
+Class balance (train): {'fake': 15478, 'real': 14522}
+
+1) Subject column vs label (train):
+label            fake  real
+subject
+Government News  1014     0
+Middle-east       530     0
+News             6099     0
+US_News           536     0
+left-news        2953     0
+politics         4346     0
+politicsNews        0  7689
+worldnews           0  6833
+
+2) Style-only baseline (caps, '!', length, apostrophes, links): test accuracy 0.983
+
+   C=0.5  validation F1 0.9797
+   C=1.0  validation F1 0.9836
+   C=2.0  validation F1 0.9880
+   C=4.0  validation F1 0.9895
+   C=8.0  validation F1 0.9889
+   best C = 4.0
+
+3) TF-IDF + logistic regression on the test set:
+              precision    recall  f1-score   support
+
+        fake     0.9930    0.9932    0.9931      4284
+        real     0.9927    0.9925    0.9926      3983
+
+    accuracy                         0.9929      8267
+   macro avg     0.9929    0.9928    0.9929      8267
+weighted avg     0.9929    0.9929    0.9929      8267
+
+Confusion matrix [rows = true fake/real, cols = predicted fake/real]:
+[[4255   29]
+ [  30 3953]]
+
+4) Same model with style cues stripped: test accuracy 0.9929
+
+Words that push towards FAKE: video, read, just, president trump, featured image, image, featured, gop, obama, watch, breaking, america, hillary, com, getty
+Words that push towards REAL: said, president donald, reuters, wednesday, tuesday, thursday, republican, friday, nov, monday, told reuters, said statement, president barack, minister, spokesman
+
+   P(real) = 0.58  ·  Senate passes budget bill after late-night vote, sending it to the president
+   P(real) = 0.00  ·  BREAKING: You won't BELIEVE what this politician just did!!! Share before it's deleted
