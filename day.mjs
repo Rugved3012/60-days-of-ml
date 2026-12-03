@@ -5,6 +5,7 @@
  *   node day.mjs new      Create the folder for your next day from the plan
  *   node day.mjs done     Record today's day, update the README and push to GitHub
  *   node day.mjs status   Show progress and what's next
+ *   node day.mjs readme   Regenerate the README progress section (no commit)
  *
  * `done` only records a day after you have written real code in solution.py,
  * so every commit on the contribution graph reflects actual work.
@@ -115,14 +116,25 @@ function renderProgress(progress) {
     const name = d ? `[${c.title}](days/${folderName(n)})` : c.title;
     return `| ${pad(n)} | ${name} | ${WEEKS[c.week]} | ${d ? `✅ ${d.date}` : '⬜'} |`;
   });
+  const next = CHALLENGES.findIndex((_, i) => !doneByDay.has(i + 1));
+  const nextLine = next < 0
+    ? '**All 60 days complete.**'
+    : `**Up next:** Day ${pad(next + 1)}: ${CHALLENGES[next].title} (${WEEKS[CHALLENGES[next].week]})`;
   return [
     `**${count} / ${CHALLENGES.length} days complete** (${pct}%)`,
     '',
     `\`${bar}\``,
     '',
+    nextLine,
+    '',
+    '<details>',
+    `<summary><b>All ${CHALLENGES.length} challenges</b></summary>`,
+    '',
     '| Day | Challenge | Topic | Status |',
     '|---|---|---|---|',
     ...rows,
+    '',
+    '</details>',
   ].join('\n');
 }
 
@@ -184,8 +196,9 @@ try {
   if (cmd === 'new') cmdNew();
   else if (cmd === 'done') cmdDone();
   else if (cmd === 'status' || !cmd) cmdStatus();
+  else if (cmd === 'readme') writeReadme(loadProgress());
   else {
-    console.log('Usage: node day.mjs <new|done|status>');
+    console.log('Usage: node day.mjs <new|done|status|readme>');
     process.exitCode = 1;
   }
 } catch (e) {
